@@ -1,0 +1,4 @@
+git clone muse-apps.bundle muse-apps
+cd muse-apps
+git remote add origin https://github.com/thesecretminds-ux/muse-apps.git
+git push -u origin main
